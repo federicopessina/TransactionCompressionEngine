@@ -85,16 +85,6 @@ docker run --rm -v ~/Documents/input:/input -v ~/Documents/output:/output assign
 
 ---
 
-## Structure
-
-- parser.py
-- optimizer.py
-- exporter.py
-- models.py
-- main.py
-
----
-
 ## Key Idea
 
 Net all portfolio flows at account level and collapse redundant transfers.
