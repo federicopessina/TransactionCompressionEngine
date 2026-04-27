@@ -1,4 +1,4 @@
-# Transaction COmpression Engine
+# Transaction Compression Engine
 
 ## How to open it
 
